@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahulat - Home Service</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Same CSS File -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Same Navbar (One Line) -->
+  <nav class="navbar navbar-expand-lg main-navbar sticky-top">
+    <div class="container">
+      <!-- Logo -->
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <span class="logo-box me-2">S</span>
+        <span class="logo-text">Sahulat</span>
+      </a>
+
+      <!-- Links (Same Line) -->
+      <div class="navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav align-items-center flex-row flex-wrap gap-3">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="home-service.html">Home Service</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="health.html">Health</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="bills-topups.html">Bills &amp; Top-ups</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Home Service Section with Background Boxes -->
+  <section class="hero-section">
+    <!-- Background Decorative Boxes -->
+    <div class="bg-box box-1"></div>
+    <div class="bg-box box-2"></div>
+    <div class="bg-box box-3"></div>
+    <div class="bg-box box-4"></div>
+
+    <div class="container position-relative hero-content">
+      <!-- Page Heading -->
+      <div class="text-center mb-4">
+        <span class="hero-badge">Home Services</span>
+        <h1 class="hero-title mt-2">Find Trusted <span>Service Providers</span></h1>
+        <p class="hero-text mt-2">
+          Filter by category, rating, or price and book verified home service professionals.
+        </p>
+      </div>
+
+      <!-- Filter Box (Category, Rating, Price) -->
+      <div class="search-box mb-4">
+        <div class="row g-3 align-items-center">
+          <div class="col-md-4 col-sm-6">
+            <select class="form-select search-input shadow-none">
+              <option selected>Category: All</option>
+              <option>AC Repair</option>
+              <option>Plumbing</option>
+              <option>Electrician</option>
+              <option>Cleaning</option>
+              <option>Carpentry</option>
+            </select>
+          </div>
+
+          <div class="col-md-4 col-sm-6">
+            <select class="form-select search-input shadow-none">
+              <option selected>Rating: All</option>
+              <option>4.8+ Stars</option>
+              <option>4.5+ Stars</option>
+              <option>4.0+ Stars</option>
+            </select>
+          </div>
+
+          <div class="col-md-4 col-sm-12">
+            <select class="form-select search-input shadow-none">
+              <option selected>Price: Any</option>
+              <option>Under Rs. 1,000</option>
+              <option>Rs. 1,000 - Rs. 2,000</option>
+              <option>Rs. 2,000+</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Provider Cards Grid -->
+      <div class="row g-4">
+        <!-- Provider 1 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="pro-card">
+            <div class="d-flex align-items-center mb-2">
+              <div class="pro-icon">BA</div>
+              <div class="ms-3">
+                <h2 class="pro-name mb-0">
+                  Bilal Ahmed
+                  <span class="verified-tag"><i class="bi bi-patch-check-fill"></i> Verified</span>
+                </h2>
+                <p class="pro-skill mb-0">AC Repair &amp; Service</p>
+              </div>
+            </div>
+
+            <p class="pro-note">Split and inverter AC servicing, gas refilling, and fault repair.</p>
+
+            <div class="d-flex justify-content-between align-items-center pt-2 pro-divider">
+              <div>
+                <span class="pro-rating"><i class="bi bi-star-fill rating-star"></i> 4.9 (85)</span>
+                <strong class="ms-2">Rs. 1,500</strong>
+              </div>
+              <a href="home-service.html" class="pro-btn">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Provider 2 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="pro-card">
+            <div class="d-flex align-items-center mb-2">
+              <div class="pro-icon teal-icon">KR</div>
+              <div class="ms-3">
+                <h2 class="pro-name mb-0">
+                  Kamran Raza
+                  <span class="verified-tag"><i class="bi bi-patch-check-fill"></i> Verified</span>
+                </h2>
+                <p class="pro-skill mb-0">Plumbing</p>
+              </div>
+            </div>
+
+            <p class="pro-note">Water tank leak repair, pipe fitting, and tap installation.</p>
+
+            <div class="d-flex justify-content-between align-items-center pt-2 pro-divider">
+              <div>
+                <span class="pro-rating"><i class="bi bi-star-fill rating-star"></i> 4.8 (64)</span>
+                <strong class="ms-2">Rs. 800</strong>
+              </div>
+              <a href="home-service.html" class="pro-btn">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Provider 3 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="pro-card">
+            <div class="d-flex align-items-center mb-2">
+              <div class="pro-icon amber-icon">ZM</div>
+              <div class="ms-3">
+                <h2 class="pro-name mb-0">
+                  Zainab Malik
+                  <span class="verified-tag"><i class="bi bi-patch-check-fill"></i> Verified</span>
+                </h2>
+                <p class="pro-skill mb-0">Cleaning</p>
+              </div>
+            </div>
+
+            <p class="pro-note">Full room, kitchen, and sofa deep cleaning on schedule.</p>
+
+            <div class="d-flex justify-content-between align-items-center pt-2 pro-divider">
+              <div>
+                <span class="pro-rating"><i class="bi bi-star-fill rating-star"></i> 5.0 (110)</span>
+                <strong class="ms-2">Rs. 2,000</strong>
+              </div>
+              <a href="home-service.html" class="pro-btn">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Provider 4 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="pro-card">
+            <div class="d-flex align-items-center mb-2">
+              <div class="pro-icon">US</div>
+              <div class="ms-3">
+                <h2 class="pro-name mb-0">
+                  Usman Siddiqui
+                  <span class="verified-tag"><i class="bi bi-patch-check-fill"></i> Verified</span>
+                </h2>
+                <p class="pro-skill mb-0">Electrician</p>
+              </div>
+            </div>
+
+            <p class="pro-note">UPS wiring, switchboard repair, ceiling fans, and breakers.</p>
+
+            <div class="d-flex justify-content-between align-items-center pt-2 pro-divider">
+              <div>
+                <span class="pro-rating"><i class="bi bi-star-fill rating-star"></i> 4.7 (52)</span>
+                <strong class="ms-2">Rs. 700</strong>
+              </div>
+              <a href="home-service.html" class="pro-btn">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Provider 5 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="pro-card">
+            <div class="d-flex align-items-center mb-2">
+              <div class="pro-icon teal-icon">FA</div>
+              <div class="ms-3">
+                <h2 class="pro-name mb-0">
+                  Fahad Ali
+                  <span class="verified-tag"><i class="bi bi-patch-check-fill"></i> Verified</span>
+                </h2>
+                <p class="pro-skill mb-0">Carpentry</p>
+              </div>
+            </div>
+
+            <p class="pro-note">Door locks, cabinet hinges, drawers, and furniture fixes.</p>
+
+            <div class="d-flex justify-content-between align-items-center pt-2 pro-divider">
+              <div>
+                <span class="pro-rating"><i class="bi bi-star-fill rating-star"></i> 4.8 (41)</span>
+                <strong class="ms-2">Rs. 1,200</strong>
+              </div>
+              <a href="home-service.html" class="pro-btn">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Provider 6 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="pro-card">
+            <div class="d-flex align-items-center mb-2">
+              <div class="pro-icon amber-icon">HN</div>
+              <div class="ms-3">
+                <h2 class="pro-name mb-0">
+                  Hina Noor
+                  <span class="verified-tag"><i class="bi bi-patch-check-fill"></i> Verified</span>
+                </h2>
+                <p class="pro-skill mb-0">Cleaning</p>
+              </div>
+            </div>
+
+            <p class="pro-note">Home surface sanitizing, glass windows, and tidy-up service.</p>
+
+            <div class="d-flex justify-content-between align-items-center pt-2 pro-divider">
+              <div>
+                <span class="pro-rating"><i class="bi bi-star-fill rating-star"></i> 4.9 (73)</span>
+                <strong class="ms-2">Rs. 1,800</strong>
+              </div>
+              <a href="home-service.html" class="pro-btn">Book</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
